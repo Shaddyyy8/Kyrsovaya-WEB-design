@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эко-Платформа ПМР | Устойчивый образ жизни</title>
+    <meta name="description" content="Платформа для продвижения устойчивого образа жизни и экологически ответственного потребления в Приднестровье">
+    
+    <!-- Schema.org для веб-сайта -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Эко-Платформа ПМР",
+        "description": "Платформа для продвижения устойчивого образа жизни",
+        "url": "https://ecoplatform-pmr.ru",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://ecoplatform-pmr.ru/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    <!-- Общие стили -->
+    <link rel="stylesheet" href="blocks.css">    
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js для графиков -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- AOS для анимаций -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+</head>
+<body>
+    <!-- Хедер -->
+    <header class="header" role="banner">
+        <div class="container">
+            <nav class="nav" aria-label="Основная навигация">
+                <a href="index.html" class="nav__logo" aria-label="На главную страницу">
+                    <img src="images/site-symbol-2.svg" alt="Эко-Платформа ПМР" class="nav__logo-img">
+                    <span class="nav__logo-text">Эко-Платформа ПМР</span>
+                </a>
+                <ul class="nav__list" id="navList">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link nav__link--active" aria-current="page">Дашборд</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="pages/calculator/calculator.html" class="nav__link">Калькуляторы</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="pages/products/products.html" class="nav__link">Эко-товары</a>
+                    </li>
+                    <!-- Корзина удалена -->
+                    <li class="nav__item">
+                        <a href="pages/articles/articles.html" class="nav__link">Статьи</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="pages/initiatives/initiatives.html" class="nav__link">Инициативы</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="pages/map/map.html" class="nav__link">Карта</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="pages/favorites/favorites.html" class="nav__link">Избранное</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="pages/contact/contact.html" class="nav__link">Обратная связь</a>
+                    </li>
+                </ul>
+                <button class="nav__mobile-btn" id="mobileMenuBtn" aria-label="Открыть меню" aria-expanded="false">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main" role="main">
+        <!-- Hero Section -->
+        <section class="hero-section" data-aos="fade-up">
+            <div class="container">
+                <div class="hero__grid">
+                    <div class="hero__content">
+                        <div class="hero__badge">
+                            🌿 Экология начинается с тебя
+                        </div>
+                        <h1 class="hero__title">
+                            Твой путь к <br>
+                            <span class="text-highlight">осознанной жизни</span>
+                        </h1>
+                        <p class="hero__description">
+                            Присоединяйся к сообществу, которое меняет мир. Отслеживай свои привычки, 
+                            считай эко-след и находи единомышленников в Приднестровье.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="#statistics" class="btn btn--primary btn--large">
+                                Начать действовать
+                            </a>
+                            <a href="pages/map/map.html" class="btn btn--outline btn--large">
+                                Найти эко-точки
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero__image">
+                        <div class="hero-image__blob hero-image__blob--1"></div>
+                        <div class="hero-image__blob hero-image__blob--2"></div>
+
+                        <!-- Main Image (более общее) -->
+                        <div class="hero__img-wrapper hero__img-wrapper--main">
+                            <img src="images/article/article11.jpg" alt="Природа и сообщество" class="hero__img hero__img--main">
+                        </div>
+
+                        <!-- Small Images (локальные) -->
+                        <div class="hero__img-wrapper hero__img-wrapper--small-1">
+                            <img src="images/article/article12.jpg" alt="Контейнеры для переработки" class="hero__img hero__img--small-1">
+                        </div>
+                        <div class="hero__img-wrapper hero__img-wrapper--small-2">
+                            <img src="images/article/article10.jpg" alt="Пейзаж" class="hero__img hero__img--small-2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats Banner -->
+        <section class="quick-stats-section" id="statistics">
+            <div class="container">
+                <div class="dashboard-quick-stats">
+                    <!-- Quick Stat 1 -->
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="dashboard-quick-stat__icon dashboard-quick-stat__icon--eco">🚴</div>
+                        <div class="dashboard-quick-stat__content">
+                            <h3 class="dashboard-quick-stat__title">Эко-баллы</h3>
+                            <div class="stat-value" id="quickEcoPoints">0</div>
+                        </div>
+                    </div>
+                    <!-- Quick Stat 2 -->
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="dashboard-quick-stat__icon dashboard-quick-stat__icon--co2">♻️</div>
+                        <div class="dashboard-quick-stat__content">
+                            <h3 class="dashboard-quick-stat__title">CO₂ (кг)</h3>
+                            <div class="stat-value" id="quickCO2Saved">0</div>
+                        </div>
+                    </div>
+                    <!-- Quick Stat 3 -->
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="dashboard-quick-stat__icon dashboard-quick-stat__icon--water">🚰</div>
+                        <div class="dashboard-quick-stat__content">
+                            <h3 class="dashboard-quick-stat__title">Вода (л)</h3>
+                            <div class="stat-value" id="quickWaterSaved">0</div>
+                        </div>
+                    </div>
+                    <!-- Quick Stat 4 -->
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="dashboard-quick-stat__icon dashboard-quick-stat__icon--waste">💡</div>
+                        <div class="dashboard-quick-stat__content">
+                            <h3 class="dashboard-quick-stat__title">Отходы (кг)</h3>
+                            <div class="stat-value" id="quickWasteRecycled">0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Dashboard Content -->
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">Ваш Эко-Дашборд</h2>
+                <p class="section-header__subtitle">Управляйте своими привычками и следите за прогрессом</p>
+            </div>
+            <div class="dashboard-main-grid">
+                    <!-- Left Column -->
+                    <div class="dashboard-col-main">
+                        <!-- Level Widget -->
+                        <div class="dashboard-card dashboard-card--margin-bottom" data-aos="fade-up">
+                            <div class="dashboard-card__header">
+                                <h3 class="dashboard-card__title">Мой уровень</h3>
+                                <span class="dashboard-card__badge" id="ecoLevelLabel">Загрузка...</span>
+                            </div>
+                            <div class="dashboard-card__body">
+                                <div class="level-progress-container">
+                                     <div class="level-progress-header">
+                                         <span class="level-progress-text" id="ecoLevelProgress">Загрузка данных...</span>
+                                     </div>
+                                     <div class="progress-bar">
+                                         <div class="progress-fill" id="ecoLevelProgressBar"></div>
+                                     </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Habits Widget -->
+                        <div class="dashboard-card" data-aos="fade-up">
+                            <div class="dashboard-card__header">
+                                <!-- Блок 'Добавить привычку' -->
+                                    <h3 class="dashboard-card__title">Добавить привычку</h3>
+                                    <span class="dashboard-card__badge">Сегодня</span>
+                                    <p class="dashboard-card__text--small">Выберите действие, чтобы добавить достижение в ваш дашборд и заработать эко-баллы.</p>
+                            </div>
+                            <div class="dashboard-card__body">
+                                <div class="habits-grid-buttons habits-row">
+                                    <button class="habit-card-btn habit-item" data-habit="bike" data-co2="1.2">
+                                        <div class="habit-card-icon">🚴</div>
+                                        <div class="habit-card-info">
+                                            <span class="habit-name">Велосипед</span>
+                                        </div>
+                                        <div class="habit-card-score">+1.2 CO₂</div>
+                                    </button>
+                                    <button class="habit-card-btn habit-item" data-habit="recycle" data-co2="0.5">
+                                        <div class="habit-card-icon">♻️</div>
+                                        <div class="habit-card-info">
+                                            <span class="habit-name">Сдача отходов</span>
+                                        </div>
+                                        <div class="habit-card-score">+0.5 CO₂</div>
+                                    </button>
+                                    <button class="habit-card-btn habit-item" data-habit="water" data-co2="0.3">
+                                        <div class="habit-card-icon">🚰</div>
+                                        <div class="habit-card-info">
+                                            <span class="habit-name">Экономия воды</span>
+                                        </div>
+                                        <div class="habit-card-score">+0.3 CO₂</div>
+                                    </button>
+                                    <button class="habit-card-btn habit-item" data-habit="energy" data-co2="0.8">
+                                        <div class="habit-card-icon">💡</div>
+                                        <div class="habit-card-info">
+                                            <span class="habit-name">Энергия</span>
+                                        </div>
+                                        <div class="habit-card-score">+0.8 CO₂</div>
+                                    </button>
+                                </div>
+                                
+                                <div class="history-header">
+                                    <h4 class="history-title">История</h4>
+                                    <div class="history-filters">
+                                        <button class="filter-btn filter-btn--active" data-filter="all" title="Все">Все</button>
+                                        <button class="filter-btn" data-filter="bike" title="Велосипед">🚴</button>
+                                        <button class="filter-btn" data-filter="recycle" title="Переработка">♻️</button>
+                                        <button class="filter-btn" data-filter="water" title="Вода">🚰</button>
+                                        <button class="filter-btn" data-filter="energy" title="Энергия">💡</button>
+                                    </div>
+                                </div>
+
+                                <div class="habits-history" id="habitsHistory">
+                                    <!-- History loaded via JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Active Initiatives -->
+                        <div class="dashboard-card" data-aos="fade-up">
+                            <div class="dashboard-card__header">
+                                <h3 class="dashboard-card__title">Мои инициативы</h3>
+                                <a href="pages/initiatives/initiatives.html" class="link-more">Смотреть все →</a>
+                            </div>
+                            <div class="dashboard-card__body">
+                                <div class="initiatives-list" id="activeInitiatives">
+                                    <!-- Loaded via JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="dashboard-col-side">
+                        <!-- Achievements -->
+                        <div class="dashboard-card" data-aos="fade-left">
+                            <div class="dashboard-card__header">
+                                <h3 class="dashboard-card__title">Достижения</h3>
+                            </div>
+                            <div class="dashboard-card__body">
+                                <div class="achievements-grid" id="achievementsList">
+                                    <!-- Loaded via JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Products -->
+                        <div class="dashboard-card" data-aos="fade-left" data-aos-delay="100">
+                            <div class="dashboard-card__header">
+                                <h3 class="dashboard-card__title">Рекомендуем</h3>
+                                <a href="pages/products/products.html" class="link-more">Все →</a>
+                            </div>
+                            <div class="dashboard-card__body">
+                                <div class="products-list-compact" id="recommendedProducts">
+                                    <!-- Loaded via JS -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Articles -->
+                        <div class="dashboard-card" data-aos="fade-left" data-aos-delay="200">
+                            <div class="dashboard-card__header">
+                                <h3 class="dashboard-card__title">Полезное</h3>
+                                <a href="pages/articles/articles.html" class="link-more">Все →</a>
+                            </div>
+                            <div class="dashboard-card__body">
+                                <div class="articles-list-compact" id="recentArticles">
+                                    <!-- Loaded via JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Settings Zone -->
+                <div class="dashboard-settings" data-aos="fade-up">
+                    <div class="dashboard-card dashboard-card--danger">
+                        <div class="dashboard-card__header">
+                            <h3 class="dashboard-card__title">Управление данными</h3>
+                        </div>
+                        <div class="dashboard-card__body dashboard-card__body--actions">
+                            <p class="dashboard-card__text--small">Вы можете сбросить все ваши данные. Это действие необратимо.</p>
+                            <button id="resetDataBtn" class="btn btn--danger">
+                                <span>🗑️</span> Сбросить все
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-container">
+                    <div class="cta-content">
+                        <h2 class="cta-title">Готовы изменить мир?</h2>
+                        <p class="cta-description">Каждое ваше действие имеет значение. Начните свой путь к осознанности прямо сейчас.</p>
+                        <div class="cta-buttons">
+                            <a href="pages/initiatives/initiatives.html" class="btn btn--white btn--lg">Присоединиться</a>
+                            <a href="pages/calculator/calculator.html" class="btn btn--outline-white btn--lg">Калькулятор экоследа</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- News Section -->
+        <section class="news-section">
+            <div class="container">
+                <div class="section-header section-header--with-actions">
+                    <h2 class="section-header__title">Последние новости</h2>
+                    <a href="pages/articles/articles.html" class="btn btn--outline">Все статьи</a>
+                </div>
+                <div class="news-grid" id="newsGrid"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <div class="footer__logo">
+                        <img src="images/site-symbol-2.svg" alt="Эко-Платформа ПМР" class="footer__logo-img">
+                        <span class="footer__logo-text">Эко-Платформа ПМР</span>
+                    </div>
+                    <p class="footer__description">
+                        Платформа для продвижения устойчивого образа жизни 
+                        и экологически ответственного потребления в Приднестровье.
+                    </p>
+                </div>
+                
+                <div class="footer__partners">
+                    <h3 class="footer__partners-title">Наши партнеры</h3>
+                    <ul class="footer__partners-list">
+                        <li class="footer__partners-item">🌍 Министерство экологии ПМР</li>
+                        <li class="footer__partners-item">♻️ ООО "ЭкоСервис"</li>
+                        <li class="footer__partners-item">🌱 Фонд "Зеленый ПМР"</li>
+                        <li class="footer__partners-item">🚴 Велосипедный клуб "ЭкоТранспорт"</li>
+                        <li class="footer__partners-item">💚 Ассоциация "ЭкоЖизнь"</li>
+                    </ul>
+                </div>
+
+                <div class="footer__contact">
+                    <h3 class="footer__contact-title">Контакты</h3>
+                    <ul class="footer__contact-list">
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-icon">📍</span>
+                            <span>г. Тирасполь, ул. Экологическая, 15</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-icon">📧</span>
+                            <span>info@ecopmr.ru</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-icon">📞</span>
+                            <span>+373 (777) 123-45</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__contact-icon">🕒</span>
+                            <span>Пн-Пт: 9:00-18:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+                <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2025 Эко-Платформа ПМР. Все права защищены.
+                </p>
+                <p class="footer__note">Учебный проект. Выполнил Гасинец Дмитрий.</p>
+                <div class="footer__links">
+                    <a href="#" class="footer__link">Политика конфиденциальности</a>
+                    <a href="#" class="footer__link">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reset Data Modal -->
+    <div id="resetModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="resetModalTitle">
+        <div class="modal__content">
+            <button id="resetModalClose" class="modal__close" aria-label="Закрыть">&times;</button>
+            <div class="modal__header">
+                <div class="modal__icon modal__icon--warning">⚠️</div>
+                <h2 id="resetModalTitle" class="modal__title">Сброс всех данных</h2>
+            </div>
+            <div class="modal__body">
+                <p class="modal__text">
+                    Вы уверены, что хотите сбросить все данные?
+                </p>
+                <p class="modal__text modal__text--secondary">
+                    Все ваши привычки, инициативы, достижения и настройки будут удалены безвозвратно.
+                </p>
+            </div>
+            <div class="modal__footer">
+                <button id="resetModalCancel" class="btn btn--secondary">Отмена</button>
+                <button id="resetModalConfirm" class="btn btn--danger">Сбросить данные</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="js/data-manager.js"></script>
+    <script src="js/initiatives.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/nav.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 100
+            });
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Обработчик для кнопки "Начать действовать"
+            const startButton = document.querySelector('.hero__actions .btn--primary');
+            if (startButton) {
+                startButton.addEventListener('click', function() {
+                    const targetSection = document.querySelector('.dashboard-main-grid');
+                    if (targetSection) {
+                        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            }
+        });
+    </script>
+
+    <!-- Модальное окно подтверждения сброса -->
+    <div id="resetModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="resetModalTitle" style="z-index: 9999;">
+        <div class="modal__content modal__content--small">
+            <button id="resetModalClose" class="modal__close" aria-label="Закрыть окно">&times;</button>
+            
+            <div class="modal__header">
+                <div class="modal__icon modal__icon--danger">⚠️</div>
+                <h2 id="resetModalTitle" class="modal__title">Подтверждение сброса данных</h2>
+            </div>
+            
+            <div class="modal__body">
+                <p class="modal__warning-text">
+                    Вы уверены, что хотите сбросить все данные? Это действие удалит:
+                </p>
+                <ul class="modal__warning-list">
+                    <li>🌱 Все эко-баллы</li>
+                    <li>📊 Статистику экономии CO₂ и воды</li>
+                    <li>♻️ Статистику переработки отходов</li>
+                    <li>🎯 Все инициативы и их прогресс</li>
+                    <li>✅ Все привычки и достижения</li>
+                    <li>❤️ Все избранные товары и точки на карте</li>
+                </ul>
+                <p class="modal__warning-text modal__warning-text--bold">
+                    Это действие нельзя отменить!
+                </p>
+            </div>
+            
+            <div class="modal__footer">
+                <button id="resetModalCancel" class="btn btn--secondary">
+                    <span>Отмена</span>
+                </button>
+                <button id="resetModalConfirm" class="btn btn--danger">
+                    <span>🗑️</span>
+                    <span>Да, сбросить все</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно статьи -->
+    <div id="articleModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal__content">
+            <button id="modalClose" class="modal__close" aria-label="Закрыть окно">&times;</button>
+            
+            <div class="modal__image">
+                <img id="modalImg" class="modal__img" src="" alt="" loading="lazy">
+            </div>
+            
+            <div class="modal__info">
+                <div class="modal__header">
+                    <div class="modal__badges">
+                        <span id="modalCategory" class="modal__badge modal__badge--category"></span>
+                        <span id="modalDate" class="modal__badge modal__badge--date"></span>
+                    </div>
+                    <h2 id="modalTitle" class="modal__title"></h2>
+                </div>
+                
+                <div class="modal__content-text">
+                    <div id="modalText" class="modal__text"></div>
+                </div>
+                
+                <!-- Кнопки поделиться -->
+                <div class="modal__share">
+                    <h3 class="modal__share-title">
+                        <span class="modal__share-icon">📤</span>
+                        Поделиться статьей
+                    </h3>
+                    <div class="modal__share-buttons">
+                        <button id="shareVk" class="btn btn--share modal__share-btn" data-network="vk">
+                            <span class="modal__share-btn-icon">VK</span>
+                            <span class="modal__share-btn-text">ВКонтакте</span>
+                        </button>
+                        <button id="shareTelegram" class="btn btn--share modal__share-btn" data-network="telegram">
+                            <span class="modal__share-btn-icon">TG</span>
+                            <span class="modal__share-btn-text">Telegram</span>
+                        </button>
+                        <button id="shareWhatsApp" class="btn btn--share modal__share-btn" data-network="whatsapp">
+                            <span class="modal__share-btn-icon">WA</span>
+                            <span class="modal__share-btn-text">WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Сохранение статьи -->
+                <div class="modal__save">
+                    <button id="modalSaveBtn" class="btn btn--secondary modal__save-btn">
+                        <span class="modal__save-btn-icon">💾</span>
+                        <span class="modal__save-btn-text">Сохранить статью</span>
+                    </button>
+                    <p class="modal__save-note">
+                        Статья будет сохранена в вашем личном кабинете
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

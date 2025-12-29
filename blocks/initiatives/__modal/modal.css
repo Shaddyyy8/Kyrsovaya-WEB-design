@@ -1,0 +1,118 @@
+#initiativeModal.modal {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background: rgba(0, 0, 0, 0.8) !important;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999 !important;
+    padding: 1rem;
+    backdrop-filter: blur(5px);
+    box-sizing: border-box;
+    inset: 0 !important;
+}
+
+#initiativeModal.modal[aria-hidden="false"] {
+    display: flex !important;
+    animation: fadeIn 0.3s ease-out;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#initiativeModal .modal__content {
+    background: var(--text-light);
+    border-radius: var(--border-radius-lg);
+    width: 100%;
+    max-width: 920px;
+    margin: 0;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    position: relative;
+    box-shadow: var(--shadow-hover);
+    display: flex;
+    flex-direction: column;
+}
+
+#initiativeModal .modal__progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+#initiativeModal .modal__progress-date {
+    font-size: 0.85rem;
+    color: var(--text-color);
+    opacity: 0.7;
+    text-align: center;
+}
+
+#initiativeModal .modal__body {
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+#initiativeModal .modal__description {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333333;
+    margin-bottom: 2rem;
+}
+
+#initiativeModal .modal__impact {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: rgba(46, 139, 87, 0.05);
+    border-radius: var(--border-radius-md);
+    border: 1px solid rgba(46, 139, 87, 0.1);
+}
+
+#initiativeModal .modal__impact-title {
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+#initiativeModal .modal__impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+#initiativeModal .modal__impact-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--text-light);
+    border-radius: var(--border-radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+#initiativeModal .modal__impact-icon {
+    font-size: 2rem;
+}
+
+#initiativeModal .modal__impact-content {
+    flex: 1;
+}
+
+#initiativeModal .modal__impact-value {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #initiativeModal .modal__impact-grid {
+        grid-template-columns: 1fr;
+    }
+}

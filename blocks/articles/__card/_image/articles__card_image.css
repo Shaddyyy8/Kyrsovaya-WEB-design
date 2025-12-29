@@ -1,0 +1,5 @@
+﻿.articles__card__image {
+    position: relative;
+    overflow: hidden;
+    height: 200px;
+}
