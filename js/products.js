@@ -140,7 +140,7 @@ function saveReviews(id, arr) {
     localStorage.setItem(`reviews_${id}`, JSON.stringify(arr)); 
 }
 
-// Создание карточки товара
+
 function createProductCard(product) {
     const favorites = getFavoritesIds();
     const isFavorite = favorites.includes(product.id);
@@ -352,7 +352,6 @@ function addReview() {
     showNotification('Отзыв успешно добавлен!');
 }
 
-// Фильтрация товаров
 function getFilteredProducts() {
     let filtered = [...PRODUCTS];
     
