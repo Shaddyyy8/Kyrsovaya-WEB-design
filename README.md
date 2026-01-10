@@ -240,8 +240,7 @@ cd REPOSITORY
 🌐 Демо-версия
 
 🔗 GitHub Pages:
-(укажи ссылку после публикации)
-https://username.github.io/repository-name/
+https://shaddyyy8.github.io/Kyrsovaya-WEB-design/
 
 👨‍🎓 Автор
 
@@ -253,3 +252,4 @@ https://username.github.io/repository-name/
 
 Проект создан в учебных целях.
 Свободен для использования и доработки.
+
